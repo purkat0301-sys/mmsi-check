@@ -1,0 +1,4 @@
+4 number(s): 1 ok, 3 error(s)
+row 2: 200123456: unknown-mid (MID 200)
+row 3: 23212345: bad-length
+row 4: 123456789: bad-format

@@ -1,0 +1,5 @@
+ship,mmsi
+ok,232123456
+unknown-mid,200123456
+short,23212345
+bad-pattern,123456789
